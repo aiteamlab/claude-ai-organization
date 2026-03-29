@@ -1,0 +1,16 @@
+# 環境変数・APIキー
+.env
+*.key
+
+# Pythonキャッシュ
+__pycache__/
+*.pyc
+*.pyo
+
+# 生成レポート（サンプル以外は除外）
+reports/
+!reports/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
